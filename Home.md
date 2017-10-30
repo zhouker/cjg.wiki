@@ -2,6 +2,6 @@
 
 藏精阁最新入口网址：http://www.cjgav.com
 
-藏精阁最新地址：https://www.92cjg.com
+藏精阁最新地址：https://www.92cjg.com   https://www.97cjg.com  https://www.mm76767.com  https://www.vod97.com
 
 或使用邮箱发送任意内容到 cjgdizhi@hotmail.com 获取最新地址
