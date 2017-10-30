@@ -4,6 +4,5 @@
 
 藏精阁最新地址：https://www.92cjg.com
               https://www.97cjg.com
-              https://www.mm76767.com
 
 或使用邮箱发送任意内容到 cjgdizhi@hotmail.com 获取最新地址
