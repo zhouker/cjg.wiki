@@ -14,6 +14,10 @@ https://www.22cjg.com
 
 https://www.17cjg.com
 
+https://www.99cjg.com
+
+https://www.97cjg.com
+
 https://www.52cjg.com
 
 https://www.vod97.com
@@ -22,7 +26,6 @@ https://www.mm76767.com
 
 https://www.92cjg.com（已废弃）
 
-https://www.97cjg.com
 
 
 或使用邮箱发送任意内容到 cjgdizhi@hotmail.com 获取最新地址
