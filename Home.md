@@ -1,6 +1,6 @@
 ### 请收藏本页面 避免更换网站域名后找不到我们
 
-藏精阁最新入口网址：http://www.cjgav.com
+藏精阁最新入口网址：http://www.cjgvod.com  http://www.cjgxx.com http://www.cjgdvd.com
 
 藏精阁最新地址：
 https://www.55cjg.com
